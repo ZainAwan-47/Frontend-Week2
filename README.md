@@ -72,25 +72,19 @@ git clone https://github.com/yourusername/Frontend-Week2.git
 
 No installation or additional packages are required.
 
----
 
 ## Live Demo
 
 Live Website:
 
-```
-Add your Netlify / GitHub Pages / Vercel link here
-```
+https://frontend-week2-seven.vercel.app/
 
----
 
 ## GitHub Repository
 
 Repository:
 
-```
-Add your GitHub repository link here
-```
+https://github.com/ZainAwan-47/Frontend-Week2.git
 
 ---
 
